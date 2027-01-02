@@ -1,5 +1,5 @@
-// Настройки Supabase для регистрации и входа.
-// Вставьте значения из Supabase → Project Settings → API.
-// Используйте только публичный anon/publishable key. НИКОГДА не публикуйте service_role key.
-window.SUPABASE_URL = "ВСТАВЬТЕ_URL_ПРОЕКТА_SUPABASE";
-window.SUPABASE_ANON_KEY = "ВСТАВЬТЕ_PUBLIC_ANON_ИЛИ_PUBLISHABLE_KEY";
+// Public Supabase browser configuration.
+// Never put a Secret key or service_role key in frontend code.
+
+window.SUPABASE_URL = "https://muflzkrvbygzdtvnyobu.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_5nal58BmAmbN8LOqunoP8g_X1dx8GkK";
